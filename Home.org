@@ -1,0 +1,3 @@
+Welcome to the org-page wiki!
+
+*The home page is under constructing currently, please see the [[Quick-Guide-to-Org-page][quick guide]] instead.*
